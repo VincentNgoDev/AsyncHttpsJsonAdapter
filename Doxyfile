@@ -1,0 +1,86 @@
+# Reproducible API documentation configuration for AsyncHttpsJsonAdapter.
+# Run from the repository root with: powershell -File tools/generate_docs.ps1
+
+PROJECT_NAME          = AsyncHttpsJsonAdapter
+PROJECT_NUMBER        = 0.1.0
+PROJECT_BRIEF         = "Optional bounded ArduinoJson adapter for AsyncHttpsServer"
+OUTPUT_DIRECTORY      = build/doxygen
+OUTPUT_LANGUAGE       = English
+INPUT                 = docs/API_REFERENCE.md \
+                        docs/API_NAMING_CONVENTION.md \
+                         docs/RELEASE_MANAGEMENT.md \
+                        docs/ARCHITECTURE.md \
+                        docs/DEVELOPER_GUIDE.md \
+                        docs/ADAPTER_GUIDE.md \
+                        docs/COMPATIBILITY.md \
+                        src/AsyncHttpsJsonAdapter.h \
+                        src/AsyncHttpsJsonAdapterImpl.h
+INPUT_ENCODING        = UTF-8
+FILE_PATTERNS         = *.h
+RECURSIVE             = NO
+SHOW_FILES            = YES
+EXCLUDE_PATTERNS      =
+EXCLUDE_SYMBOLS       = async_https_json::detail::*
+EXAMPLE_PATH          = examples
+EXAMPLE_PATTERNS      = *.ino *.h
+EXAMPLE_RECURSIVE     = YES
+IMAGE_PATH            = docs/diagrams
+USE_MDFILE_AS_MAINPAGE = docs/API_REFERENCE.md
+SOURCE_BROWSER        = YES
+INLINE_SOURCES        = NO
+STRIP_CODE_COMMENTS   = NO
+REFERENCED_BY_RELATION = YES
+REFERENCES_RELATION   = YES
+CALL_GRAPH            = YES
+CALLER_GRAPH          = YES
+
+EXTRACT_ALL           = YES
+EXTRACT_PRIVATE       = NO
+EXTRACT_STATIC        = NO
+HIDE_UNDOC_MEMBERS    = YES
+HIDE_UNDOC_CLASSES    = YES
+WARNINGS              = YES
+WARN_IF_UNDOCUMENTED  = YES
+WARN_IF_DOC_ERROR     = YES
+WARN_NO_PARAMDOC      = YES
+WARN_AS_ERROR         = NO
+WARN_FORMAT           = "$file:$line: $text"
+WARN_LOGFILE          = build/doxygen/warnings.log
+QUIET                 = NO
+
+MARKDOWN_SUPPORT      = YES
+JAVADOC_AUTOBRIEF     = YES
+OPTIMIZE_OUTPUT_FOR_C = NO
+ALLEXTERNALS          = NO
+EXTERNAL_GROUPS       = YES
+EXTERNAL_PAGES        = YES
+SEARCH_INCLUDES       = YES
+INCLUDE_PATH          = ../AsyncHttpsServer/src
+INCLUDE_FILE_PATTERNS = *.h
+ENABLE_PREPROCESSING  = YES
+MACRO_EXPANSION       = NO
+PREDEFINED            = ARDUINOJSON_VERSION_MAJOR=7
+
+GENERATE_HTML         = YES
+HTML_OUTPUT           = html
+GENERATE_TREEVIEW     = YES
+GENERATE_LATEX        = NO
+GENERATE_RTF          = NO
+GENERATE_MAN          = NO
+GENERATE_XML          = NO
+
+HAVE_DOT              = YES
+DOT_PATH              =
+DOT_IMAGE_FORMAT      = svg
+INTERACTIVE_SVG       = YES
+CLASS_GRAPH           = YES
+COLLABORATION_GRAPH   = YES
+GRAPHICAL_HIERARCHY   = YES
+INCLUDE_GRAPH         = YES
+INCLUDED_BY_GRAPH     = YES
+CALL_GRAPH            = YES
+CALLER_GRAPH          = YES
+UML_LOOK              = YES
+DOT_GRAPH_MAX_NODES   = 45
+MAX_DOT_GRAPH_DEPTH   = 3
+DOT_CLEANUP           = YES

@@ -1,0 +1,19 @@
+name: Adapter board compatibility report
+about: Share a community compile or runtime result for an Adapter target
+labels: [board-compatibility]
+body:
+  - type: markdown
+    attributes:
+      value: This report is community-reported, not an official support claim. Include the Core version too. Remove Wi-Fi secrets, private keys, MAC addresses, serial numbers and unsanitized logs.
+  - type: input
+    id: config
+    attributes: { label: Board revision, FQBN, Arduino-ESP32 Core, PSRAM mode }
+    validations: { required: true }
+  - type: input
+    id: versions
+    attributes: { label: AsyncHttpsServer, AsyncHttpsJsonAdapter and ArduinoJson versions }
+    validations: { required: true }
+  - type: textarea
+    id: result
+    attributes: { label: Example/test command and sanitized result }
+    validations: { required: true }

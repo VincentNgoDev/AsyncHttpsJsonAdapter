@@ -1,0 +1,23 @@
+# Arduino build output and generated firmware
+build/
+cmake-build-*/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.a
+
+# Local credentials and private keys
+wifi_secrets.h
+credentials.local.h
+*.local.pem
+*.local.key
+
+# Generated test/build output
+*.exe
+*.out
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

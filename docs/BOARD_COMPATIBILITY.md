@@ -1,0 +1,1 @@
+Community board compatibility reports for the Adapter should identify both the adapter and Core versions. Use the Core library's `docs/BOARD_COMPATIBILITY_REPORT_TEMPLATE.md`; remove all network/device identifiers and credentials before submitting.
