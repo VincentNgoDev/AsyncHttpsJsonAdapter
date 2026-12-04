@@ -132,6 +132,7 @@ jobs:
           test "$(doxygen --version | cut -d' ' -f1)" = "1.18.0"
           test "$(dpkg-query -W -f='${Version}' graphviz)" = "2.42.2-9ubuntu0.1"
       - run: sed -i 's|^INCLUDE_PATH .*|INCLUDE_PATH = dependencies/AsyncHttpsServer/src|' Doxyfile
+      - run: mkdir -p build/doxygen
       - run: doxygen Doxyfile
       - run: python3 tools/normalize_diagram_line_endings.py
       - run: python3 tools/fix_doxygen_index_anchors.py build/doxygen/html
