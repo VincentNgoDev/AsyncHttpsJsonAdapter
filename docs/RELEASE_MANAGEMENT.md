@@ -27,4 +27,4 @@ This table lists the versions tested or qualified for this Adapter release. It d
 - Create Adapter tags and releases only after this repository's own release qualification and owner approval.
 - Do not create, move, or require a Core tag as a side effect of an Adapter release.
 
-While Core is private, the Adapter CI workflow pins a full Core commit SHA and reads it with the `CORE_REPO_READ_TOKEN` repository secret. After Core is public and its `v0.1.0` tag exists, setting the Adapter repository variable `CORE_REPOSITORY_PUBLIC=true` selects that public tag without a private token. Keep this switch unset while the Core repository is private.
+While Core is private, the Adapter CI workflow pins a full Core commit SHA and checks it out with a read-only Core deploy key stored as the `CORE_REPO_READ_KEY` Adapter repository secret. The deploy key is scoped to the Core repository and cannot write to it. After Core is public and its `v0.1.0` tag exists, setting the Adapter repository variable `CORE_REPOSITORY_PUBLIC=true` selects that public tag without a private credential. Keep this switch unset while the Core repository is private.
