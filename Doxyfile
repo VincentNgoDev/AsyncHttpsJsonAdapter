@@ -6,6 +6,7 @@ PROJECT_NUMBER        = 0.1.0
 PROJECT_BRIEF         = "Optional bounded ArduinoJson adapter for AsyncHttpsServer"
 OUTPUT_DIRECTORY      = build/doxygen
 OUTPUT_LANGUAGE       = English
+CASE_SENSE_NAMES     = NO
 INPUT                 = docs/API_REFERENCE.md \
                         docs/API_NAMING_CONVENTION.md \
                          docs/RELEASE_MANAGEMENT.md \
